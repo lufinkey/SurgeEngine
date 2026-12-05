@@ -34,11 +34,11 @@
       "hash": "74bbe87b58a727021ab0d6593b4b4816d26f307c"
     },
     "com.psydack.uimgui": {
-      "version": "https://github.com/psydack/uimgui.git",
+      "version": "https://github.com/Tirtstan/uimgui.git#fix/apple-silicon-editor-cpu",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "37eb192e70a45ee3e77b75303babcb279426b165"
+      "hash": "8fd16706fe1fdf2f4b14218ba4eb2b5acd49ee7a"
     },
     "com.singularitygroup.hotreload": {
       "version": "git+https://gitlab.hotreload.net/root/hot-reload-releases.git#1.13.23",
